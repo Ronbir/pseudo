@@ -4,13 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>css-position</title>
+    <style>
+        .swim-container{
+            position: relative;
+            border: 2px solid peru;
+        }
+        .box{
+            border: 2px dotted plum;
+            width: 200px;
+        }
+        /* .ring{
+            position: relative;
+            left: 30px;
+            top: -50px;
+        } */
+         /* .ring{
+            position: absolute;
+            top: 40px;
+            left: 100px;
+
+         } */
+        .ring{
+            position: sticky;
+        }
+        .dymmy{
+            border:1px solid turquoise;
+            width: 200px;
+            height: 200px;
+        }
+        .ring{
+            position: sticky;
+            top: 0px;
+            
+        }
+
+    </style>
 </head>
 <body>
     <h3>css position</h3>
     <ol>
         <li>Static</li>
-        <li>Relative</li>
-        <li>Absolute</li>
+        <li>Relative: <small>current position er relative a koto tuk change hobe and will not leave the current position</small></li>
+        <li>Absolute <small>will lose it's own position and move based on the root</small></li>
         <li>Fixed</li>
         <li>Sticky</li>
     </ol>
@@ -24,6 +59,20 @@
         <div class="box water">
             <img src="swim/water.svg" alt="">
         </div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
+        <div class="dymmy"></div>
 
     </div>
 </body>
